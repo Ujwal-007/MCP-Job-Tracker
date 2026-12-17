@@ -466,6 +466,6 @@ Real issues found and fixed while building this, each with a test:
 
 **Author:** Ujwal Puri
 Final-year B.Sc. CSIT student, Kathmandu, Nepal
-🔗 LinkedIn: _(add link)_ · 🐙 GitHub: _(add link)_
+🔗 LinkedIn: https://www.linkedin.com/in/ujwal-puri-96b2942a8/· 🐙 GitHub: = https://github.com/Ujwal-007
 
 > Built as a learning and portfolio project to explore how to give an AI assistant useful tools safely. Feedback and issues are welcome.
