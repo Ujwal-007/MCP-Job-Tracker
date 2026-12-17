@@ -1,0 +1,11 @@
+{
+	"mcpServers": {
+		"job-tracker": {
+			"type": "stdio",
+			"command": "C:\\Users\\Helios\\Desktop\\mcp-job-tracker\\.venv\\Scripts\\python.exe",
+			"args": [
+				"C:\\Users\\Helios\\Desktop\\mcp-job-tracker\\server.py"
+			]
+		}
+	}
+}
