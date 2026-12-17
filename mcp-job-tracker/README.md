@@ -208,7 +208,7 @@ Being explicit about this matters more than any feature. See [Known limitations]
 ### Install
 
 ```bash
-git clone https://https://github.com/Ujwal-007/MCP-Job-Tracker
+git clone https://github.com/Ujwal-007/MCP-Job-Tracker.git
 cd mcp-job-tracker
 
 python -m venv .venv
